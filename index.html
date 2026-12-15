@@ -620,6 +620,89 @@ footer a:hover{
     font-size:32px;
   }
 }
+  /* FIXTURES & RESULTS DESIGN */
+.fixtures-section {
+  background: #f0f3fa;
+  padding: 60px 5%;
+}
+
+.fixtures-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.match-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 5px 20px #00000010;
+  border-left: 5px solid #e00000;
+}
+
+.match-card.upcoming {
+  border-left-color: #123de0;
+}
+
+.match-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.match-status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  background: #e5f7eb;
+  color: #147a35;
+}
+
+.match-status.finished {
+  background: #eee;
+  color: #444;
+}
+
+.match-teams {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.match-teams h3 {
+  font-size: 17px;
+  margin: 0;
+}
+
+.match-score {
+  font-size: 30px;
+  font-weight: 900;
+  color: #e00000;
+}
+
+.match-date {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  color: #555;
+  font-size: 14px;
+}
+
+@media(max-width:650px) {
+  .fixtures-grid {
+    grid-template-columns: 1fr;
+  }
+  .match-card {
+    padding: 20px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -657,6 +740,7 @@ footer a:hover{
     <a href="#history">History</a>
     <a href="#programs">Programs</a>
     <a href="#tournament">Tournament</a>
+    <a href="#fixtures">Fixtures & Results</a>
     <a href="#sponsorship">Sponsorship</a>
     <a href="#gallery">Gallery</a>
     <a href="#register" class="btn">Join Now</a>
@@ -1053,6 +1137,132 @@ footer a:hover{
 
 </section>
 
+<!-- FIXTURES & RESULTS -->
+<!-- Your fixtures code goes here -->
+<!-- FIXTURES & RESULTS -->
+<section id="fixtures" class="fixtures-section">
+  <div class="container">
+    <h2>Fixtures & Results</h2>
+    <p>Kiboga District 5th Division League • 2026/2027</p>
+
+    <div class="fixtures-grid">
+
+      <div class="match-card">
+        <div class="match-top">
+          <span>Matchday 1</span>
+          <span class="match-status finished">FULL TIME</span>
+        </div>
+        <div class="match-teams">
+          <h3>Black Bullets FC</h3>
+          <div class="match-score">2 - 1</div>
+          <h3>Black Stars</h3>
+        </div>
+        <div class="match-date">5 December 2026 • Ssaza • 4:00 PM</div>
+      </div>
+
+      <div class="match-card">
+        <div class="match-top">
+          <span>Matchday 2</span>
+          <span class="match-status finished">FULL TIME</span>
+        </div>
+        <div class="match-teams">
+          <h3>Black Stars</h3>
+          <div class="match-score">0 - 0</div>
+          <h3>Kibiga United FC</h3>
+        </div>
+        <div class="match-date">11 December 2026 • Ssaza • 4:00 PM</div>
+      </div>
+
+      <div class="match-card upcoming">
+        <div class="match-top">
+          <span>Matchday 4</span>
+          <span class="match-status">UPCOMING</span>
+        </div>
+        <div class="match-teams">
+          <h3>Kalagala Standard FC</h3>
+          <div class="match-score">VS</div>
+          <h3>Black Stars</h3>
+        </div>
+        <div class="match-date">21 December 2026 • Kibooba P/S • 4:00 PM</div>
+      </div>
+
+      <div class="match-card upcoming">
+        <div class="match-top">
+          <span>Matchday 5</span>
+          <span class="match-status">UPCOMING</span>
+        </div>
+        <div class="match-teams">
+          <h3>Black Stars</h3>
+          <div class="match-score">VS</div>
+          <h3>Kabutemba United FC</h3>
+        </div>
+        <div class="match-date">4 January 2027 • Sazza • 4:00 PM</div>
+      </div>
+
+      <div class="match-card upcoming">
+        <div class="match-top">
+          <span>Matchday 6</span>
+          <span class="match-status">UPCOMING</span>
+        </div>
+        <div class="match-teams">
+          <h3>Black Stars</h3>
+          <div class="match-score">VS</div>
+          <h3>Divine United FC</h3>
+        </div>
+        <div class="match-date">10 January 2027 • Ssaza • 4:00 PM</div>
+      </div>
+
+      <div class="match-card upcoming">
+        <div class="match-top">
+          <span>Matchday 7</span>
+          <span class="match-status">UPCOMING</span>
+        </div>
+        <div class="match-teams">
+          <h3>Black Stars</h3>
+          <div class="match-score">VS</div>
+          <h3>New Life High School FC</h3>
+        </div>
+        <div class="match-date">17 January 2027 • Ssaza • 4:00 PM</div>
+      </div>
+
+      <div class="match-card upcoming">
+        <div class="match-top">
+          <span>Matchday 8</span>
+          <span class="match-status">UPCOMING</span>
+        </div>
+        <div class="match-teams">
+          <h3>Kambugu Flying Eagles FC</h3>
+          <div class="match-score">VS</div>
+          <h3>Black Stars</h3>
+        </div>
+        <div class="match-date">21 January 2027 • Kirangira • 4:00 PM</div>
+      </div>
+
+      <div class="match-card upcoming">
+        <div class="match-top">
+          <span>Matchday 9</span>
+          <span class="match-status">UPCOMING</span>
+        </div>
+        <div class="match-teams">
+          <h3>Black Stars</h3>
+          <div class="match-score">VS</div>
+          <h3>Kizinga United FC</h3>
+        </div>
+        <div class="match-date">26 January 2027 • Ssaza • 4:00 PM</div>
+      </div>
+
+      <div class="match-card upcoming">
+        <div class="match-top">
+          <span>Matchday 10</span>
+          <span class="match-status">UPCOMING</span>
+        </div>
+        <div class="match-teams">
+          <h3>Kiboga Central FC</h3>
+          <div class="match-score">VS</div>
+          <h3>Black Stars</h3>
+        </div>
+        <div class="match-date">31 January 2027 • Kibiga • 4:00 PM</div>
+      </div>
 
 <!-- SPONSORSHIP -->
 <section id="sponsorship" class="sponsorship">
@@ -1349,8 +1559,7 @@ footer a:hover{
 
     <img src="team5.jpg" alt="Black Stars Soccer Academy team">
     
-    <img src=image/under12-team.jpg"
-         alt="Black Stars Under-12 team
+    <img src=image/under12-team.jpg" alt="Black Stars Under-12 team
     celebrating with their trophy">
     
   </div>
