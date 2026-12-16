@@ -745,6 +745,37 @@ footer a:hover{
     padding: 20px;
   }
 }
+  
+ /* GALLERY POP-UP */
+.gallery img{
+  cursor:zoom-in;
+}
+.lightbox{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:#000e;
+  z-index:100;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.lightbox.show{
+  display:flex;
+}
+.lightbox img{
+  max-width:100%;
+  max-height:90vh;
+  border-radius:10px;
+}
+.lightbox span{
+  position:absolute;
+  top:15px;
+  right:25px;
+  color:white;
+  font-size:40px;
+  cursor:pointer;
+} 
 
 </style>
 </head>
@@ -1938,7 +1969,27 @@ function toggleMenu(){
   menu.classList.toggle("show");
 }
 </script>
+<div class="lightbox" id="lightbox">
+  <span>&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
 
+<script>
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lightbox-img');
+
+document.querySelectorAll('.gallery img').forEach(function(img){
+  img.addEventListener('click', function(){
+    lbImg.src = img.src;
+    lb.classList.add('show');
+  });
+});
+
+lb.addEventListener('click', function(){
+  lb.classList.remove('show');
+});
+  
+</script>
 </body>
 </html>
 
